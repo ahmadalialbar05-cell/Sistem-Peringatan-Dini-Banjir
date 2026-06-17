@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    FILE: MainPage.xaml [CLEAN REBUILD]
+    x:Class harus persis sama dengan namespace+classname di .cs
+-->
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             BackgroundColor="#F3F4F6">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20"
+                             HorizontalOptions="Center"
+                             VerticalOptions="Center">
+
+            <Image Source="dotnet_bot.png"
+                   HeightRequest="100"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,10"/>
+
+            <Label Text="EARLY WARNING SYSTEM BANJIR"
+                   FontSize="20" FontAttributes="Bold"
+                   TextColor="#1E3A8A"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Sistem Otentikasi Biometrik Terintegrasi Haar Cascade"
+                   FontSize="13" TextColor="#4B5563"
+                   HorizontalOptions="Center"
+                   Margin="0,-15,0,10"/>
+
+            <Frame BackgroundColor="White" Padding="20"
+                   CornerRadius="10" WidthRequest="320">
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Form Otentikasi Pengguna"
+                           FontAttributes="Bold" FontSize="14"
+                           TextColor="Black"
+                           HorizontalOptions="Center"/>
+
+                    <Entry x:Name="EntryUser"
+                           Placeholder="Username"
+                           BackgroundColor="#F3F4F6"
+                           TextColor="Black"/>
+
+                    <Entry x:Name="EntryPass"
+                           Placeholder="Password"
+                           IsPassword="True"
+                           BackgroundColor="#F3F4F6"
+                           TextColor="Black"/>
+
+                    <Label Text="Pilih Hak Akses / Peran Sistem:"
+                           FontSize="11" TextColor="Gray"/>
+
+                    <Picker x:Name="PickerRole"
+                            Title="-- Pilih Role Peran --"
+                            BackgroundColor="#F3F4F6"
+                            TextColor="Black">
+                        <Picker.Items>
+                            <x:String>Admin Ahli Hidrologi (Stasiun Pusat)</x:String>
+                            <x:String>Masyarakat / Warga Terdampak Banjir</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Button Text="MASUK KE VALIDASI BIOMETRIK"
+                            BackgroundColor="#1E3A8A"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            Clicked="OnLoginClicked"
+                            Margin="0,10,0,0"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

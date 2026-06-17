@@ -1,0 +1,27 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.FaceVerificationPage"
+             BackgroundColor="#F3F4F6">
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30" HorizontalOptions="Center" VerticalOptions="Center">
+
+            <Label x:Name="LabelRole" Text="SISTEM PEMINDAI BIOMETRIK" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" TextColor="#1E3A8A"/>
+            <Label x:Name="LabelHaarStatus" Text="Status: Kamera Siap. Silakan klik tombol untuk mengambil foto wajah Anda." FontSize="12" FontAttributes="Italic" HorizontalOptions="Center" TextColor="#4B5563"/>
+
+            <Frame CornerRadius="10" Padding="0" IsClippedToBounds="True" BackgroundColor="Black" HeightRequest="250" WidthRequest="320">
+                <Grid>
+                    <Image x:Name="ImgWajahHasil" Aspect="AspectFill" HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand"/>
+
+                    <Border x:Name="BorderHaarROI" Stroke="Lime" StrokeThickness="3" StrokeShape="RoundRectangle 5" HeightRequest="160" WidthRequest="160" HorizontalOptions="Center" VerticalOptions="Center" IsVisible="False">
+                        <Label Text="HAAR CASCADE ROI FACE" TextColor="Lime" FontAttributes="Bold" FontSize="9" Margin="5,2,0,0" VerticalOptions="Start" HorizontalOptions="Start"/>
+                    </Border>
+                </Grid>
+            </Frame>
+
+            <Button x:Name="BtnAmbilFoto" Text="BUKA KAMERA &amp; AMBIL FOTO WAJAH" BackgroundColor="#F59E0B" TextColor="White" FontAttributes="Bold" WidthRequest="320" Clicked="OnCaptureFaceClicked"/>
+            <Button x:Name="BtnLanjut" Text="AKSES MASUK DASHBOARD UTAMA" BackgroundColor="#10B981" TextColor="White" FontAttributes="Bold" WidthRequest="320" Clicked="OnNextPageClicked" IsVisible="False"/>
+            <Button Text="Batalkan Otentikasi" BackgroundColor="Transparent" TextColor="#EF4444" WidthRequest="320" Clicked="OnCancelClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

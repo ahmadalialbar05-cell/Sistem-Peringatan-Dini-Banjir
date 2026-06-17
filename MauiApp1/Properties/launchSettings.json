@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MauiApp1": {
+      "commandName": "Project"
+    },
+    "Windows Machine": {
+      "commandName": "MsixPackage",
+      "nativeDebugging": true
+    }
+  }
+}
